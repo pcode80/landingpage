@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Landing Page Demo</title>
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+			font-family: 'Segoe UI', Arial, sans-serif;
+			background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+		}
+		.header {
+			background: #283593;
+			color: #fff;
+			padding: 36px 0 24px 0;
+			text-align: center;
+			box-shadow: 0 2px 8px rgba(40,53,147,0.08);
+		}
+		.header h1 {
+			margin: 0;
+			font-size: 2.5em;
+			letter-spacing: 2px;
+		}
+		.header p {
+			margin-top: 12px;
+			font-size: 1.2em;
+			color: #cfd8dc;
+		}
+		.main {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: space-between;
+			max-width: 1100px;
+			margin: 40px auto;
+			background: #fff;
+			border-radius: 16px;
+			box-shadow: 0 4px 24px rgba(44,62,80,0.13);
+			padding: 32px;
+		}
+		.column {
+			flex: 1 1 320px;
+			margin: 16px;
+			background: #e3f0ff;
+			border-radius: 10px;
+			box-shadow: 0 2px 8px rgba(44,62,80,0.09);
+			padding: 24px 18px;
+			min-width: 280px;
+		}
+		.column h2 {
+			color: #283593;
+			margin-top: 0;
+		}
+		.column p {
+			color: #444;
+		}
+		.demo {
+			text-align: center;
+			margin: 36px 0 0 0;
+		}
+		.demo a {
+			display: inline-block;
+			background: #283593;
+			color: #fff;
+			font-weight: bold;
+			text-decoration: none;
+			padding: 12px 32px;
+			border-radius: 24px;
+			font-size: 1.1em;
+			box-shadow: 0 2px 8px rgba(40,53,147,0.12);
+			transition: background 0.2s;
+		}
+		.demo a:hover {
+			background: #3949ab;
+		}
+		.footer {
+			background: #e3f0ff;
+			color: #888;
+			text-align: center;
+			padding: 18px 0 10px 0;
+			font-size: 1em;
+			margin-top: 40px;
+			border-top: 1px solid #b3c2e0;
+		}
+		@media (max-width: 900px) {
+			.main {
+				flex-direction: column;
+				padding: 16px;
+			}
+			.column {
+				margin: 12px 0;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="header">
+		<h1>Welcome to My Landing Page</h1>
+		<p>Showcasing creativity, alignment, and user-friendly design with HTML & CSS</p>
+	</div>
+	<div class="main">
+		<div class="column">
+			<h2>About This Page</h2>
+			<p>This landing page demonstrates the use of columns, sections, and modern CSS for a visually appealing layout. Explore how alignment, color palette, and spacing create a user-friendly experience.</p>
+		</div>
+		<div class="column">
+			<h2>Features</h2>
+			<ul style="color:#444; margin-left:18px;">
+				<li>Responsive columns and sections</li>
+				<li>Modern color palette</li>
+				<li>Header and footer</li>
+				<li>Easy navigation</li>
+				<li>Clean, readable typography</li>
+			</ul>
+		</div>
+		<div class="column">
+			<h2>Get Started</h2>
+			<p>Use this template to kickstart your own landing page project. Customize sections, add your content, and experiment with CSS for unique results.</p>
+		</div>
+	</div>
+	<div class="demo">
+		<span style="font-size:1.15em; font-weight:500;">FOR DEMO</span>
+		&nbsp; <a href="#">CLICK HERE</a>
+	</div>
+	<div class="footer">
+		&copy; 2025 Landing Page Demo. All rights reserved.
+	</div>
+</body>
+</html>
